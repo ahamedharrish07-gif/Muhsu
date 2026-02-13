@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For Muhsu ❤️</title>
+
+<style>
+body{
+    text-align:center;
+    font-family:Arial;
+    background:linear-gradient(#ffe6f0,#fff);
+    margin-top:120px;
+    overflow:hidden;
+}
+h1{
+    color:#ff3385;
+    font-size:40px;
+}
+button{
+    padding:12px 30px;
+    font-size:18px;
+    border:none;
+    border-radius:25px;
+    margin:10px;
+    cursor:pointer;
+}
+#yes{ background:#ff3385; color:white; }
+#no{ background:#eee; }
+</style>
+</head>
+
+<body>
+
+<audio autoplay loop>
+  <source src="rangjo.mp3" type="audio/mpeg">
+</audio>
+
+<h2>Harrish ❤️ Muhsu</h2>
+<h1>Will you be mine forever Muhsu?</h1>
+
+<button id="yes" onclick="yesClick()">Yes</button>
+<button id="no" onmouseover="moveBtn()">No</button>
+
+<script>
+function yesClick(){
+    alert("Love you mayiluuu ❤️");
+}
+
+function moveBtn(){
+    var btn=document.getElementById("no");
+    btn.style.position="absolute";
+    btn.style.top=Math.random()*400+"px";
+    btn.style.left=Math.random()*400+"px";
+}
+</script>
+
+</body>
+</html>
